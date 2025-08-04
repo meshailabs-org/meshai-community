@@ -1,0 +1,51 @@
+title: "[Idea] "
+labels: ["enhancement", "discussion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Share Your Ideas
+        
+        Have an idea for improving MeshAI? We'd love to hear it!
+  
+  - type: input
+    id: title
+    attributes:
+      label: Idea Title
+      description: Brief title for your idea
+      placeholder: "Add support for XYZ framework"
+    validations:
+      required: true
+  
+  - type: textarea
+    id: description
+    attributes:
+      label: Idea Description
+      description: Describe your idea in detail
+      placeholder: "I think it would be great if MeshAI could..."
+    validations:
+      required: true
+  
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: How would this feature be used?
+      placeholder: "This would help developers who..."
+    validations:
+      required: true
+  
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered any alternatives?
+      placeholder: "I've also thought about..."
+  
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I'm willing to help implement this feature
+          required: false

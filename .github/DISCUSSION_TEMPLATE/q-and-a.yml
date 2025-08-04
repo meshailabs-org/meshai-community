@@ -1,0 +1,60 @@
+title: "[Q&A] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Ask a Question
+        
+        Need help with MeshAI? Ask your question here!
+  
+  - type: input
+    id: title
+    attributes:
+      label: Question
+      description: What's your question?
+      placeholder: "How do I integrate MeshAI with..."
+    validations:
+      required: true
+  
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: What area does your question relate to?
+      options:
+        - Integration
+        - Configuration
+        - Troubleshooting
+        - Best Practices
+        - Architecture
+        - Performance
+        - Other
+    validations:
+      required: true
+  
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Provide any relevant context or background
+      placeholder: "I'm trying to..."
+    validations:
+      required: true
+  
+  - type: textarea
+    id: attempted
+    attributes:
+      label: What I've Tried
+      description: What have you already attempted?
+      placeholder: "I've tried..."
+  
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Relevant environment details
+      placeholder: |
+        - MeshAI version:
+        - Framework:
+        - OS:

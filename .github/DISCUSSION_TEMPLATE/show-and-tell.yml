@@ -1,0 +1,66 @@
+title: "[Show & Tell] "
+labels: ["showcase", "community"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Show Off Your Project!
+        
+        Built something cool with MeshAI? Share it with the community!
+  
+  - type: input
+    id: project-name
+    attributes:
+      label: Project Name
+      description: What's your project called?
+      placeholder: "My AI Assistant Hub"
+    validations:
+      required: true
+  
+  - type: textarea
+    id: description
+    attributes:
+      label: Project Description
+      description: Tell us about your project
+      placeholder: "I built a system that..."
+    validations:
+      required: true
+  
+  - type: dropdown
+    id: frameworks
+    attributes:
+      label: Frameworks Used
+      description: Which AI frameworks did you integrate?
+      multiple: true
+      options:
+        - LangChain
+        - CrewAI
+        - AutoGen
+        - OpenAI
+        - Anthropic
+        - Custom REST API
+        - Other
+  
+  - type: textarea
+    id: technical-details
+    attributes:
+      label: Technical Details
+      description: Share interesting technical aspects
+      placeholder: "The most challenging part was..."
+  
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Share relevant links
+      placeholder: |
+        - GitHub: https://...
+        - Demo: https://...
+        - Blog post: https://...
+  
+  - type: textarea
+    id: lessons
+    attributes:
+      label: Lessons Learned
+      description: What did you learn building this?
+      placeholder: "I learned that..."

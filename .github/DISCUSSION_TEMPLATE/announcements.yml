@@ -1,0 +1,36 @@
+title: "[Announcement] "
+labels: ["announcement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Official Announcement
+        
+        Use this template for official MeshAI announcements only.
+  
+  - type: input
+    id: title
+    attributes:
+      label: Announcement Title
+      description: Brief title for the announcement
+      placeholder: "MeshAI v1.0 Released"
+    validations:
+      required: true
+  
+  - type: textarea
+    id: details
+    attributes:
+      label: Announcement Details
+      description: Full details of the announcement
+      placeholder: "We're excited to announce..."
+    validations:
+      required: true
+  
+  - type: textarea
+    id: links
+    attributes:
+      label: Related Links
+      description: Any relevant links (documentation, releases, etc.)
+      placeholder: |
+        - Release notes: https://...
+        - Documentation: https://...
