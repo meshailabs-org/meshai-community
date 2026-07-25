@@ -24,7 +24,7 @@ Examples of behavior that contributes to a positive environment for our communit
 
 ### In Discussions and Issues
 
-* **Stay on topic**: Keep discussions relevant to MeshAI, AI agent orchestration, and related technologies
+* **Stay on topic**: Keep discussions relevant to MeshAI, AI agent observability and governance, and related technologies
 * **Be constructive**: Provide helpful feedback and suggestions rather than just criticism
 * **Search first**: Before asking questions or posting issues, search existing discussions and documentation
 * **Use clear titles**: Write descriptive titles that help others understand the topic quickly

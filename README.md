@@ -1,29 +1,36 @@
-# MeshAI Community
+# MeshAI Labs Community
 
-Welcome to the MeshAI Community! This is the central hub for discussions, collaboration, and community engagement around the MeshAI platform and the Agent Mesh Protocol (AMP).
+Welcome to the MeshAI Labs community! This is the central hub for discussions, collaboration, and community engagement around the MeshAI Agent Control Plane.
 
 ## 🌟 About MeshAI
 
-MeshAI is the universal AI agent orchestration platform that connects agents from 15+ frameworks and providers into one unified mesh. Built on the open-source Agent Mesh Protocol (AMP), MeshAI enables seamless communication and collaboration between AI agents regardless of their underlying framework.
+MeshAI is the Agent Control Plane: unified observability, governance, and cost intelligence for AI agents in production. It discovers, monitors, and governs AI agents across your organization regardless of framework or vendor, with EU AI Act compliance built in.
+
+The platform is built on four pillars:
+
+- **Agent Discovery & Registry**: Auto-discover every AI agent in your organization, including shadow agents, with health monitoring and framework-agnostic metadata
+- **Anomaly Detection**: Behavioral drift, cost anomalies, and reliability decay detection for production agents
+- **Cost Intelligence**: Token-level spend attribution by team, project, and agent, with budget guardrails
+- **Governance & Compliance**: Policy-as-code, EU AI Act audit trails, and human-in-the-loop approval workflows
 
 ## 💬 Community Discussions
 
 We use GitHub Discussions for community engagement. Join us to:
 
-- **Ask Questions**: Get help with integration, troubleshooting, or best practices
+- **Ask Questions**: Get help with integration, telemetry setup, or best practices
 - **Share Ideas**: Propose new features or improvements
-- **Show & Tell**: Share your projects built with MeshAI
-- **General Discussion**: Connect with other developers building AI agent systems
+- **Show & Tell**: Share how you monitor and govern your agents
+- **General Discussion**: Connect with others running AI agents in production
 
 [**Join the Discussion →**](https://github.com/meshailabs-org/meshai-community/discussions)
 
 ## 🚀 Quick Links
 
 - **Website**: [meshai.dev](https://meshai.dev)
-- **Documentation**: [Getting Started Guide](https://github.com/meshailabs-org/meshai-guides/blob/main/getting-started.md)
-- **AMP Protocol Specification**: [View Spec](https://github.com/agentmeshprotocol/agentmeshprotocol/blob/main/docs/protocol-specification.md)
-- **Python SDK**: [amp-python-sdk](https://github.com/agentmeshprotocol/amp-python-sdk)
-- **Admin Dashboard**: [Live Demo](https://admin-dashboard-v2-zype6jntia-uc.a.run.app)
+- **Control Plane**: [app.meshai.dev](https://app.meshai.dev)
+- **Blog**: [meshai.dev/blog](https://meshai.dev/blog)
+- **Python SDK**: [meshai-sdk-python](https://github.com/meshailabs-org/meshai-sdk-python) ([PyPI](https://pypi.org/project/meshai-sdk/))
+- **Claude Code Connector**: [meshai-claude-code](https://github.com/meshailabs-org/meshai-claude-code) ([PyPI](https://pypi.org/project/meshai-claude-code/))
 
 ## 📋 Discussion Categories
 
@@ -40,7 +47,7 @@ Get help with technical questions, integration issues, or best practices.
 Share your projects, use cases, and success stories using MeshAI.
 
 ### 💬 General
-General discussions about AI agents, orchestration patterns, and the ecosystem.
+General discussions about AI agent observability, governance, cost management, and the ecosystem.
 
 ## 🤝 Contributing
 
@@ -58,21 +65,18 @@ Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct]
 
 ### Getting Started
 - [MeshAI Overview](https://meshai.dev)
-- [Quick Start Guide](https://github.com/meshailabs-org/meshai-guides/blob/main/getting-started.md)
-- [API Documentation](https://agent-registry-zype6jntia-uc.a.run.app/docs)
+- [Blog: guides and product deep dives](https://meshai.dev/blog)
 
 ### SDKs & Integration
-- [Python SDK](https://github.com/agentmeshprotocol/amp-python-sdk)
-- [Framework Examples](https://github.com/meshailabs-org/meshai-guides)
+- [Python SDK](https://github.com/meshailabs-org/meshai-sdk-python): export agent telemetry (OpenTelemetry-native)
+- [Claude Code Connector](https://github.com/meshailabs-org/meshai-claude-code): durable telemetry for Claude Code sessions
 
-### Protocol & Architecture
-- [Agent Mesh Protocol (AMP) Specification](https://github.com/agentmeshprotocol/agentmeshprotocol/blob/main/docs/protocol-specification.md)
-- [Architecture Overview](https://github.com/meshailabs-org/meshai-guides)
+MeshAI ingests standard OTLP/OpenTelemetry traces, so agents built on CrewAI, AutoGen, LangGraph, or custom stacks can all report in.
 
 ## 🌐 Community Guidelines
 
 1. **Be Respectful**: Treat all community members with respect and professionalism
-2. **Stay On Topic**: Keep discussions relevant to MeshAI and AI agent orchestration
+2. **Stay On Topic**: Keep discussions relevant to MeshAI and running AI agents in production
 3. **Share Knowledge**: Help others when you can and share your experiences
 4. **No Spam**: Avoid promotional content unrelated to MeshAI
 5. **Constructive Feedback**: Provide helpful, constructive feedback
@@ -85,7 +89,7 @@ Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct]
 
 ## 🎉 Join Our Growing Community
 
-Whether you're building AI agents, exploring orchestration patterns, or just curious about the future of AI collaboration, you're welcome here!
+Whether you're deploying AI agents, wrangling agent sprawl, or preparing for EU AI Act compliance, you're welcome here!
 
 Start by:
 1. ⭐ Star this repository

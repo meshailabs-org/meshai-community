@@ -117,10 +117,10 @@ Types:
 
 ## 📚 Resources
 
-- [MeshAI Documentation](https://github.com/meshailabs-org/meshai-guides)
-- [Agent Mesh Protocol Spec](https://github.com/agentmeshprotocol/agentmeshprotocol)
-- [Python SDK](https://github.com/agentmeshprotocol/amp-python-sdk)
-- [Getting Started Guide](https://github.com/meshailabs-org/meshai-guides/blob/main/getting-started.md)
+- [MeshAI Website](https://meshai.dev)
+- [Blog](https://meshai.dev/blog)
+- [Python SDK](https://github.com/meshailabs-org/meshai-sdk-python)
+- [Claude Code Connector](https://github.com/meshailabs-org/meshai-claude-code)
 
 ## ❓ Need Help?
 
