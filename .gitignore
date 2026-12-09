@@ -1,0 +1,3 @@
+# Agent rules files are local only (not committed to public repos)
+AGENTS.md
+CLAUDE.md
